@@ -21,7 +21,7 @@ print("Remainder (Modulus):", float1 % float2)
 print("Power (Exponent):", float1 ** float2)
 
 # COMPLEX numbers (has real + imaginary part)
-comp1 = 2 + 3j
+comp1 = 2 + 3j 
 comp2 = 1 - 2j
 print("\n--- FOR COMPLEX NUMBERS ---")
 print("Add:", comp1 + comp2)
